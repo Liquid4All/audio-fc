@@ -1,0 +1,8 @@
+[project]
+name = "audiofc-voxtral-example"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = ["audio-fc", "soundfile==0.14.0"]
+
+[tool.uv.sources]
+audio-fc = { path = "../..", editable = true }

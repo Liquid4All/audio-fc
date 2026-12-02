@@ -1,0 +1,15 @@
+[project]
+name = "audiofc-moss-audio-example"
+version = "0.1.0"
+requires-python = ">=3.14,<3.15"
+dependencies = ["audio-fc", "soundfile==0.13.1", "torch==2.10.0", "torchaudio==2.10.0"]
+
+[tool.uv.sources]
+audio-fc = { path = "../..", editable = true }
+torch = { index = "pytorch-cpu", marker = "sys_platform == 'linux'" }
+torchaudio = { index = "pytorch-cpu", marker = "sys_platform == 'linux'" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

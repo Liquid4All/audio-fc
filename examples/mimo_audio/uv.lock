@@ -1,0 +1,1220 @@
+version = 1
+revision = 3
+requires-python = "==3.12.*"
+resolution-markers = [
+    "platform_machine == 'x86_64' and sys_platform == 'linux'",
+]
+supported-markers = [
+    "platform_machine == 'x86_64' and sys_platform == 'linux'",
+]
+conflicts = [[
+    { package = "audiofc-mimo-audio-example", extra = "cuda" },
+    { package = "audiofc-mimo-audio-example", extra = "rocm" },
+]]
+
+[manifest]
+
+[[manifest.dependency-metadata]]
+name = "flash-attn"
+version = "2.8.3"
+requires-dist = ["torch", "einops"]
+
+[[package]]
+name = "accelerate"
+version = "1.6.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "huggingface-hub", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "numpy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "packaging", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "psutil", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pyyaml", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "safetensors", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torch", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torch", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/8a/6e/c29a1dcde7db07f47870ed63e5124086b11874ad52ccd533dc1ca2c799da/accelerate-1.6.0.tar.gz", hash = "sha256:28c1ef1846e690944f98b68dc7b8bb6c51d032d45e85dcbb3adb0c8b99dffb32", size = 363804, upload-time = "2025-04-01T11:53:03.037Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/63/b1/8198e3cdd11a426b1df2912e3381018c4a4a55368f6d0857ba3ca418ef93/accelerate-1.6.0-py3-none-any.whl", hash = "sha256:1aee717d3d3735ad6d09710a7c26990ee4652b79b4e93df46551551b5227c2aa", size = 354748, upload-time = "2025-04-01T11:53:01.298Z" },
+]
+
+[[package]]
+name = "aiohappyeyeballs"
+version = "2.7.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ce/f4/eec0465c2f67b2664688d0240b3212d5196fd89e741df67ddb81f8d35658/aiohappyeyeballs-2.7.1.tar.gz", hash = "sha256:065665c041c42a5938ed220bdcd7230f22527fbec085e1853d2402c8a3615d9d", size = 24757, upload-time = "2026-07-01T17:11:55.501Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/71/43/1947f06babed6b3f1d7f38b0c767f52df66bfb2bc10b468c4a7de9eceff2/aiohappyeyeballs-2.7.1-py3-none-any.whl", hash = "sha256:9243213661e29250eb41368e5daa826fc017156c3b8a11440826b2e3ed376472", size = 15038, upload-time = "2026-07-01T17:11:54.055Z" },
+]
+
+[[package]]
+name = "aiohttp"
+version = "3.14.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "aiohappyeyeballs", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "aiosignal", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "attrs", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "frozenlist", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "multidict", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "propcache", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "yarl", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/6c/4c/bdccd81e9ee225b69c60e7766c9a5b05364f118f4d383713b89a682d772d/aiohttp-3.14.5.tar.gz", hash = "sha256:5558a7f5a05af9ecf744af91e5baefc436f93c9333e656c27ec253f9a6bbe178", size = 8078052, upload-time = "2026-10-11T01:05:12.408Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/da/e4/aa172eb534b7f02f1f8ff1c3213347eaf3cf218db91a727c6863c22f1035/aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:20f085697d7e911f1f73c43ed03fafbed1e7121797e2eb5428efa80398060584", size = 1919630, upload-time = "2026-10-11T01:00:32.548Z" },
+    { url = "https://files.pythonhosted.org/packages/03/ad/6ddfe0aacd931c17b53533336d97e9d11a98b96d6ae815a9da0b19f82ccf/aiohttp-3.14.5-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:3be7dd397d64ca3e1869626fa9318aaebb54b7bf93bc72d7a205448d83e4f748", size = 1899501, upload-time = "2026-10-11T01:00:46.629Z" },
+    { url = "https://files.pythonhosted.org/packages/68/30/173960c42b05a6c59f7558e4b12a4b0d9ba376cf6aa9bde7f9e08a30ca8d/aiohttp-3.14.5-py3-none-any.whl", hash = "sha256:efc21a454892828368b11c2c780de0ff8bc991f73f6b99c6b66e56205470929b", size = 279517, upload-time = "2026-10-11T01:05:08.523Z" },
+]
+
+[[package]]
+name = "aiosignal"
+version = "1.4.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "frozenlist", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/61/62/06741b579156360248d1ec624842ad0edf697050bbaf7c3e46394e106ad1/aiosignal-1.4.0.tar.gz", hash = "sha256:f47eecd9468083c2029cc99945502cb7708b082c232f9aca65da147157b251c7", size = 25007, upload-time = "2025-07-03T22:54:43.528Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fb/76/641ae371508676492379f16e2fa48f4e2c11741bd63c48be4b12a6b09cba/aiosignal-1.4.0-py3-none-any.whl", hash = "sha256:053243f8b92b990551949e63930a839ff0cf0b0ebbe0597b0f3fb19e1a0fe82e", size = 7490, upload-time = "2025-07-03T22:54:42.156Z" },
+]
+
+[[package]]
+name = "annotated-types"
+version = "0.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/5f/56/a8120250d128bed162cd73c76d45f6ef9991f3e068f62a8ee060afa3104a/annotated_types-0.8.0.tar.gz", hash = "sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7", size = 15893, upload-time = "2026-07-23T20:16:13.995Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl", hash = "sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0", size = 13427, upload-time = "2026-07-23T20:16:12.938Z" },
+]
+
+[[package]]
+name = "anyio"
+version = "4.16.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "idna", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz", hash = "sha256:59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb", size = 310971, upload-time = "2026-11-01T11:20:07.282Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl", hash = "sha256:c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026", size = 134521, upload-time = "2026-11-01T11:20:05.59Z" },
+]
+
+[[package]]
+name = "attrs"
+version = "26.1.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c03148528be8cac2408564a6c9a0cc7e9171802bc1d26985/attrs-26.1.0.tar.gz", hash = "sha256:d03ceb89cb322a8fd706d4fb91940737b6642aa36998fe130a9bc96c985eff32", size = 952055, upload-time = "2026-03-19T14:22:25.026Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl", hash = "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309", size = 67548, upload-time = "2026-03-19T14:22:23.645Z" },
+]
+
+[[package]]
+name = "audio-fc"
+version = "1.0.0"
+source = { editable = "../../" }
+dependencies = [
+    { name = "datasets", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "jsonschema", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "openai", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pydantic", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "rfc3339-validator", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "rfc3986-validator", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "datasets", specifier = ">=4.2.0" },
+    { name = "jsonschema", specifier = ">=4.26.0" },
+    { name = "openai", specifier = ">=3.52.0" },
+    { name = "pydantic", specifier = ">=2.14.3" },
+    { name = "rfc3339-validator", specifier = ">=0.1.4" },
+    { name = "rfc3986-validator", specifier = ">=0.1.1" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "pyrefly", specifier = ">=1.4.1" },
+    { name = "ruff", specifier = ">=0.17.5" },
+]
+
+[[package]]
+name = "audiofc-mimo-audio-example"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "accelerate", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "audio-fc", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "einops", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "flash-attn", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "huggingface-hub", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "ninja", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "numpy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "packaging", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "psutil", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pyarrow", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "setuptools", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "soundfile", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torch", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torch", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torchaudio", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torchaudio", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torchcodec", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "transformers", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "wheel", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+
+[package.optional-dependencies]
+cuda = [
+    { name = "torch", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
+    { name = "torchaudio", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
+]
+rocm = [
+    { name = "torch", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
+    { name = "torchaudio", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
+    { name = "triton-rocm", marker = "platform_machine == 'x86_64' and sys_platform == 'linux'" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "accelerate", specifier = "==1.6.0" },
+    { name = "audio-fc", editable = "../../" },
+    { name = "einops", specifier = "==0.8.1" },
+    { name = "flash-attn", specifier = "==2.8.3" },
+    { name = "huggingface-hub", specifier = "==0.36.0" },
+    { name = "ninja" },
+    { name = "numpy", specifier = "==1.26.4" },
+    { name = "packaging" },
+    { name = "psutil" },
+    { name = "pyarrow", specifier = "<26" },
+    { name = "setuptools" },
+    { name = "soundfile", specifier = "==0.13.1" },
+    { name = "torch", specifier = "==2.10.0" },
+    { name = "torch", marker = "extra == 'cuda'", specifier = "==2.10.0" },
+    { name = "torch", marker = "extra == 'rocm'", specifier = "==2.10.0+rocm7.1", index = "https://download.pytorch.org/whl/rocm7.1", conflict = { package = "audiofc-mimo-audio-example", extra = "rocm" } },
+    { name = "torchaudio", specifier = "==2.10.0" },
+    { name = "torchaudio", marker = "extra == 'cuda'", specifier = "==2.10.0" },
+    { name = "torchaudio", marker = "extra == 'rocm'", specifier = "==2.10.0+rocm7.1", index = "https://download.pytorch.org/whl/rocm7.1", conflict = { package = "audiofc-mimo-audio-example", extra = "rocm" } },
+    { name = "torchcodec", specifier = "==0.10.0" },
+    { name = "transformers", specifier = "==4.49.0" },
+    { name = "triton-rocm", marker = "extra == 'rocm'", specifier = "==3.6.0", index = "https://download.pytorch.org/whl/rocm7.1" },
+    { name = "wheel" },
+]
+provides-extras = ["cuda", "rocm"]
+
+[[package]]
+name = "certifi"
+version = "2026.11.20"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz", hash = "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e", size = 128901, upload-time = "2026-11-20T23:37:49.522Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl", hash = "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f", size = 127913, upload-time = "2026-11-20T23:37:48.117Z" },
+]
+
+[[package]]
+name = "cffi"
+version = "2.1.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pycparser", marker = "(implementation_name != 'PyPy' and platform_machine == 'x86_64' and sys_platform == 'linux') or (implementation_name == 'PyPy' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b1/db/dceb9dd5b231e1da801793f8acc9f3c52a7e1afe40bb1aae37e02b0faad5/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf", size = 221822, upload-time = "2026-08-03T21:19:52.054Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/52/3fa190537004dd7f0ab860a6dc7c0175b8667f68d1e618a46f5498d30250/cffi-2.1.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:210019b6c7cf07f081b4c54635c8cf744377001350e29cc0f81c4377b4797735", size = 223597, upload-time = "2026-08-03T21:19:54.515Z" },
+]
+
+[[package]]
+name = "charset-normalizer"
+version = "3.5.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz", hash = "sha256:a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff", size = 189359, upload-time = "2026-11-23T02:46:51.755Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/67/92/6db11254f4009dd980e17473a0ee4a4b54945df4d8346af4bef8999ab85a/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:e5e4785d8a0adeadfbdf75f4efc357911842674651cbafd7e97f69b11ec3cbc6", size = 257134, upload-time = "2026-11-23T02:43:57.512Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/a1/172b880e2666371817666fff6b9e43cf0e50e8be91e38158fab8c83c29ba/charset_normalizer-3.5.3-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:366f5efe95a6149ecbcebf779c2594a6a4ff6fc116402826c72ed0eccd6aabe9", size = 259298, upload-time = "2026-11-23T02:44:11.73Z" },
+    { url = "https://files.pythonhosted.org/packages/5f/02/b01868added37f27a6b0fd29e7fa19d0ae52b3fdbfc6fde6b9c98ef377ec/charset_normalizer-3.5.3-cp37-abi3-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:26c6ad87bb79628954b52f8f7b9e18ab5cd9667546712ded9689fb7677e630d6", size = 234407, upload-time = "2026-11-23T02:46:10.528Z" },
+    { url = "https://files.pythonhosted.org/packages/3a/fe/aa2706988f2e4e46e79a488383dfd2f4d166728e046d8ae29cf8466d38e2/charset_normalizer-3.5.3-cp37-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:3e8da696ef1935a019c10ec16555a062183ddf6d5901e296edeca4b2a8f84e1d", size = 236268, upload-time = "2026-11-23T02:46:24.607Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/0d/07ab8eb9b7015274353eac2add4067bde1ab1b51912bbae505392905eedd/charset_normalizer-3.5.3-py3-none-any.whl", hash = "sha256:96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132", size = 68878, upload-time = "2026-11-23T02:46:50.665Z" },
+]
+
+[[package]]
+name = "cuda-bindings"
+version = "12.9.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "cuda-pathfinder", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a9/c1/dabe88f52c3e3760d861401bb994df08f672ec893b8f7592dc91626adcf3/cuda_bindings-12.9.4-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:fda147a344e8eaeca0c6ff113d2851ffca8f7dfc0a6c932374ee5c47caa649c8", size = 12151019, upload-time = "2025-10-21T14:51:43.167Z" },
+]
+
+[[package]]
+name = "cuda-pathfinder"
+version = "1.9.1"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/62/8e/e6101ff068e7e78b362879ffc0c7cbfe68c9742943c9b034f009fe19f88f/cuda_pathfinder-1.9.1-py3-none-any.whl", hash = "sha256:b743c132f90ad2d1e71d43fd28f31ebcde518f943e50fd44aca62b2a80d5230d", size = 63462, upload-time = "2026-11-19T04:26:29.241Z" },
+]
+
+[[package]]
+name = "datasets"
+version = "5.0.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "dill", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "filelock", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "fsspec", extra = ["http"], marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "httpx", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "huggingface-hub", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "multiprocess", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "numpy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "packaging", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pandas", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pyarrow", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pyyaml", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "requests", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "tqdm", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "xxhash", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/0a/5b/836516269d4f618efe621661cfb6f9acc57e6f95265db3efaee48a5ffe04/datasets-5.0.1.tar.gz", hash = "sha256:ce22bb851efd7494f08aad33b940803784434f6e77763d00679a0dc45fcf686a", size = 641498, upload-time = "2026-07-28T11:09:12.016Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/44/0b/98fc6eb83333508ca5f44c52b3e287ea8137a0ad582714e2cbc67a02154b/datasets-5.0.1-py3-none-any.whl", hash = "sha256:9fbf73688f8c18f7529b4fe592abd04015f81d1e58001e4bac73ffb2b39d7cc4", size = 559079, upload-time = "2026-07-28T11:09:10.266Z" },
+]
+
+[[package]]
+name = "dill"
+version = "0.4.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/e1/56027a71e31b02ddc53c7d65b01e68edf64dea2932122fe7746a516f75d5/dill-0.4.1.tar.gz", hash = "sha256:423092df4182177d4d8ba8290c8a5b640c66ab35ec7da59ccfa00f6fa3eea5fa", size = 187315, upload-time = "2026-01-19T02:36:56.85Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1e/77/dc8c558f7593132cf8fefec57c4f60c83b16941c574ac5f619abb3ae7933/dill-0.4.1-py3-none-any.whl", hash = "sha256:1e1ce33e978ae97fcfcff5638477032b801c46c7c65cf717f95fbc2248f79a9d", size = 120019, upload-time = "2026-01-19T02:36:55.663Z" },
+]
+
+[[package]]
+name = "einops"
+version = "0.8.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/81/df4fbe24dff8ba3934af99044188e20a98ed441ad17a274539b74e82e126/einops-0.8.1.tar.gz", hash = "sha256:de5d960a7a761225532e0f1959e5315ebeafc0cd43394732f103ca44b9837e84", size = 54805, upload-time = "2025-02-09T03:17:00.434Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/87/62/9773de14fe6c45c23649e98b83231fffd7b9892b6cf863251dc2afa73643/einops-0.8.1-py3-none-any.whl", hash = "sha256:919387eb55330f5757c6bea9165c5ff5cfe63a642682ea788a6d472576d81737", size = 64359, upload-time = "2025-02-09T03:17:01.998Z" },
+]
+
+[[package]]
+name = "filelock"
+version = "4.3.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/b2/de/99f4266dc2b97503fe35af46d4bf54ea4d434bc322992103145c9de7da95/filelock-4.3.2.tar.gz", hash = "sha256:4f0a21c70447782453c06bb20a9863ee385ead1abaef22049af79289496851b3", size = 744182, upload-time = "2026-11-27T22:58:32.45Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d7/4f/6429bb372197194e65bb33885cd112c7008c2b9cf7496285874aa274e506/filelock-4.3.2-py3-none-any.whl", hash = "sha256:02a8801bc6b2a80921bf3d7895c63084d53bae2a3c86783adce5ae2b89a1825b", size = 244905, upload-time = "2026-11-27T22:58:31.01Z" },
+]
+
+[[package]]
+name = "flash-attn"
+version = "2.8.3"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "einops", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torch", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "torch", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/3b/b2/8d76c41ad7974ee264754709c22963447f7f8134613fd9ce80984ed0dab7/flash_attn-2.8.3.tar.gz", hash = "sha256:1e71dd64a9e0280e0447b8a0c2541bad4bf6ac65bdeaa2f90e51a9e57de0370d", size = 8447812, upload-time = "2025-08-15T08:28:12.911Z" }
+
+[[package]]
+name = "frozenlist"
+version = "1.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/f5/c831fac6cc817d26fd54c7eaccd04ef7e0288806943f7cc5bbf69f3ac1f0/frozenlist-1.8.0.tar.gz", hash = "sha256:3ede829ed8d842f6cd48fc7081d7a41001a56f1f38603f9d49bf3020d59a31ad", size = 45875, upload-time = "2025-10-06T05:38:17.865Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6a/bd/d91c5e39f490a49df14320f4e8c80161cfcce09f1e2cde1edd16a551abb3/frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:494a5952b1c597ba44e0e78113a7266e656b9794eec897b19ead706bd7074383", size = 242411, upload-time = "2025-10-06T05:36:09.801Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/96/007e5944694d66123183845a106547a15944fbbb7154788cbf7272789536/frozenlist-1.8.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:776f352e8329135506a1d6bf16ac3f87bc25b28e765949282dcc627af36123aa", size = 239096, upload-time = "2025-10-06T05:36:22.129Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/9a/e35b4a917281c0b8419d4207f4334c8e8c5dbf4f3f5f9ada73958d937dcc/frozenlist-1.8.0-py3-none-any.whl", hash = "sha256:0c18a16eab41e82c295618a77502e17b195883241c563b00f0aa5106fc4eaa0d", size = 13409, upload-time = "2025-10-06T05:38:16.721Z" },
+]
+
+[[package]]
+name = "fsspec"
+version = "2026.6.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/10/a1/ae4e3e5003468d6391d2c77b6fa1cd73bd5d13511d81c642d7b28ac90ed4/fsspec-2026.6.0.tar.gz", hash = "sha256:f5bac145310fe30e16e1471bd6840b2d990d609e872251d7e674241822abf01a", size = 313646, upload-time = "2026-06-16T01:57:28.105Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e5/22/4222d7ddf3da30f363edaa98e329c2bce6c65497c9cb2810931c8b2c0fbc/fsspec-2026.6.0-py3-none-any.whl", hash = "sha256:02e0b71817df9b2169dc30a16832045764def1191b43dcff5bb85bdee212d2a1", size = 203949, upload-time = "2026-06-16T01:57:26.358Z" },
+]
+
+[package.optional-dependencies]
+http = [
+    { name = "aiohttp", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+
+[[package]]
+name = "h11"
+version = "0.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz", hash = "sha256:4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1", size = 101250, upload-time = "2025-04-24T03:35:25.427Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl", hash = "sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86", size = 37515, upload-time = "2025-04-24T03:35:24.344Z" },
+]
+
+[[package]]
+name = "hf-xet"
+version = "1.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/2f/18/d91c20f815df6cc496a5d0ad8db6d274dad5c0cfcd59babfa2440a9aba44/hf_xet-1.8.0.tar.gz", hash = "sha256:10ed23b51dacf7917d64f335c25048deb470efa755e9989b218fc0531386138e", size = 1013014, upload-time = "2026-10-30T10:04:33.741Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f8/1e/1e8ecc05ef034e9a95c18ed32d2ec07905a7cd2ca611a9d88e25ee1f4850/hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:29dab7c904cd1914a0439c6e1306c12c7497c8bd32290fbe563ebf51ca4b6d6d", size = 4292483, upload-time = "2026-10-30T10:04:22.875Z" },
+    { url = "https://files.pythonhosted.org/packages/48/77/886f09e91a5eadb054ce03b8855323cd2a72f20db76ab4119e0ecda65eef/hf_xet-1.8.0-cp38-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:1ebaf248c9bef8bb0c9d1d8d71db1fdf0cac14f922cc7a936a81adbf12eb5f01", size = 4500689, upload-time = "2026-10-30T10:04:28.394Z" },
+]
+
+[[package]]
+name = "httpcore"
+version = "1.0.9"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "certifi", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "h11", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/06/94/82699a10bca87a5556c9c59b5963f2d039dbd239f25bc2a63907a05a14cb/httpcore-1.0.9.tar.gz", hash = "sha256:6e34463af53fd2ab5d807f399a9b45ea31c3dfa2276f15a2c3f00afff6e176e8", size = 85484, upload-time = "2025-04-24T22:06:22.219Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl", hash = "sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55", size = 78784, upload-time = "2025-04-24T22:06:20.566Z" },
+]
+
+[[package]]
+name = "httpcore2"
+version = "2.17.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "h11", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "truststore", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ae/c2/5ceabefc58023fb8d40d16f35e389d6ce1f0641e07852e20b10a17723ada/httpcore2-2.17.0.tar.gz", hash = "sha256:cf652b1f8e892ada4ab189b395c444ca3afbea4cb9a05f9a8359431228c0d040", size = 71463, upload-time = "2026-11-30T15:51:48.882Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ec/0b/617a09b1d9c80717d1ab0c48184504504fa39ec784ee070b0f4aa2107f0a/httpcore2-2.17.0-py3-none-any.whl", hash = "sha256:72e3674317e5d6bdfc4ca5ea52e4b05302b0b185f95eecfb7dd9399230c51a6f", size = 86100, upload-time = "2026-11-30T15:51:45.914Z" },
+]
+
+[[package]]
+name = "httpx"
+version = "0.29.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "certifi", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "httpcore", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "idna", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/9a/d5/b4d2c4d397b7c0222635cd069098f232fb5cba31f6749e77b339e263b52c/httpx-0.29.0.tar.gz", hash = "sha256:700928ee6c1f4213795e67c47eba8f8553639069fea89199f71d654e38edc593", size = 141642, upload-time = "2026-11-26T15:58:37.028Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl", hash = "sha256:6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1", size = 73532, upload-time = "2026-11-26T15:58:35.703Z" },
+]
+
+[[package]]
+name = "httpx2"
+version = "2.17.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "httpcore2", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "idna", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "truststore", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/65/39/26097287d6ff579ce0e74e5d2e0559bc38cbfe193aa6b816d922ae8ec4c2/httpx2-2.17.0.tar.gz", hash = "sha256:807d9eb393c8d8c20accf33a6a596343dfda6c7cdbcb972ed4163c900dcdf89f", size = 106759, upload-time = "2026-11-30T15:51:50.129Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a6/3c/6112b7c372a84a332db85f208ba31fccf9287d6ca67d6107c454e00ba4f3/httpx2-2.17.0-py3-none-any.whl", hash = "sha256:4345a932391496a082b65929f72260dbc9ce5cd2d21bcb28d00f0569935a6eb1", size = 100259, upload-time = "2026-11-30T15:51:47.481Z" },
+]
+
+[[package]]
+name = "huggingface-hub"
+version = "0.36.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "filelock", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "fsspec", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "hf-xet", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "packaging", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pyyaml", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "requests", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "tqdm", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/98/63/4910c5fa9128fdadf6a9c5ac138e8b1b6cee4ca44bf7915bbfbce4e355ee/huggingface_hub-0.36.0.tar.gz", hash = "sha256:47b3f0e2539c39bf5cde015d63b72ec49baff67b6931c3d97f3f84532e2b8d25", size = 463358, upload-time = "2025-10-23T12:12:01.413Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cb/bd/1a875e0d592d447cbc02805fd3fe0f497714d6a2583f59d14fa9ebad96eb/huggingface_hub-0.36.0-py3-none-any.whl", hash = "sha256:7bcc9ad17d5b3f07b57c78e79d527102d08313caa278a641993acddcb894548d", size = 566094, upload-time = "2025-10-23T12:11:59.557Z" },
+]
+
+[[package]]
+name = "idna"
+version = "3.20"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz", hash = "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44", size = 216463, upload-time = "2026-09-17T14:11:04.752Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl", hash = "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c", size = 69583, upload-time = "2026-09-17T14:11:03.168Z" },
+]
+
+[[package]]
+name = "jinja2"
+version = "3.1.6"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "markupsafe", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz", hash = "sha256:0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d", size = 245115, upload-time = "2025-03-05T20:05:02.478Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl", hash = "sha256:85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67", size = 134899, upload-time = "2025-03-05T20:05:00.369Z" },
+]
+
+[[package]]
+name = "jiter"
+version = "0.19.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/67/de/8dfd06a2153d8ab6a83a8ca8f8ae3ff860ce2fe324ee6a5d05294b621c2a/jiter-0.19.0.tar.gz", hash = "sha256:ba3064f8be276d7cfb83c2fb85c858be533da2c2f80f9b048c3781b45a57a195", size = 665248, upload-time = "2026-11-06T15:03:33.462Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/8c/41/22f74631763c50a6ec76fec1e6a9557ffba181fe5048135520284a5746f3/jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:0956b5f58b804221dfb929c120e6d4032138fed20c1cc0ef683a2d1326255e46", size = 338071, upload-time = "2026-11-06T15:01:35.871Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/53/fef6d7566fdc019201be101bb63056a01ac3746c4f072901318593c65a2b/jiter-0.19.0-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "sha256:1427fd34cf36db7c13d9643465a9fe00bfcc9ba969d8a633e43a4e2525afb565", size = 515375, upload-time = "2026-11-06T15:01:40.9Z" },
+    { url = "https://files.pythonhosted.org/packages/7b/00/03f9750ce7fc6882c00e030f5843afaec7ab06813ebe2f0d363acaadb973/jiter-0.19.0-graalpy312-graalpy250_312_native-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:885673d25907536b3bce8d61accd67a534eb3ad5fa2dc7ebfa67c4842b3b0060", size = 301132, upload-time = "2026-11-06T15:03:28.217Z" },
+]
+
+[[package]]
+name = "jsonschema"
+version = "4.26.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "attrs", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "jsonschema-specifications", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "referencing", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "rpds-py", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b3/fc/e067678238fa451312d4c62bf6e6cf5ec56375422aee02f9cb5f909b3047/jsonschema-4.26.0.tar.gz", hash = "sha256:0c26707e2efad8aa1bfc5b7ce170f3fccc2e4918ff85989ba9ffa9facb2be326", size = 366583, upload-time = "2026-01-07T13:41:07.246Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/69/90/f63fb5873511e014207a475e2bb4e8b2e570d655b00ac19a9a0ca0a385ee/jsonschema-4.26.0-py3-none-any.whl", hash = "sha256:d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce", size = 90630, upload-time = "2026-01-07T13:41:05.306Z" },
+]
+
+[[package]]
+name = "jsonschema-specifications"
+version = "2025.9.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "referencing", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/19/74/a633ee74eb36c44aa6d1095e7cc5569bebf04342ee146178e2d36600708b/jsonschema_specifications-2025.9.1.tar.gz", hash = "sha256:b540987f239e745613c7a9176f3edb72b832a4ac465cf02712288397832b5e8d", size = 32855, upload-time = "2025-09-08T01:34:59.186Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/41/45/1a4ed80516f02155c51f51e8cedb3c1902296743db0bbc66608a0db2814f/jsonschema_specifications-2025.9.1-py3-none-any.whl", hash = "sha256:98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe", size = 18437, upload-time = "2025-09-08T01:34:57.871Z" },
+]
+
+[[package]]
+name = "markupsafe"
+version = "3.0.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/9b/e422a865e1d5d57d0e509b4e0bf1c1a70a7f6382c29a5aa428df994c8bc8/markupsafe-3.0.4.tar.gz", hash = "sha256:2e9ad7dd851bf45fab9f75cbff4cb493fee9979e8d8c7c9c3ee119022518edd6", size = 153777, upload-time = "2026-10-02T23:07:22.29Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/4f/a7/aeedb5140afa41fc74c225e9184ab96723a6e873b6ee1c9fede7283456d8/markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8e124f974786f831d6043728e38296969d3579db8896fe004682f5758e613581", size = 22985, upload-time = "2026-10-02T23:04:57.521Z" },
+    { url = "https://files.pythonhosted.org/packages/0c/fe/fb1e79be0fea60aa32602ebefc9c35a82bb42b4df157285ab7dfec12341a/markupsafe-3.0.4-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:c9a7f43c0b202b334cc9184af09bb8f21d3a209e038efaf106936fb69e6b026e", size = 23048, upload-time = "2026-10-02T23:05:04.479Z" },
+]
+
+[[package]]
+name = "mpmath"
+version = "1.3.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e0/47/dd32fa426cc72114383ac549964eecb20ecfd886d1e5ccf5340b55b02f57/mpmath-1.3.0.tar.gz", hash = "sha256:7a28eb2a9774d00c7bc92411c19a89209d5da7c4c9a9e227be8330a23a25b91f", size = 508106, upload-time = "2023-03-07T16:47:11.061Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl", hash = "sha256:a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c", size = 536198, upload-time = "2023-03-07T16:47:09.197Z" },
+]
+
+[[package]]
+name = "multidict"
+version = "7.2.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/7b/6b/29ef8e752f5854dcc267ded0652c475bec99b86f255957a0d4fcad657b18/multidict-7.2.1.tar.gz", hash = "sha256:e8af3e6f1bdbc31fd762b094133b478b89988eaebc63cbe82b1d9e3bbd15cede", size = 369994, upload-time = "2026-10-24T20:41:35.457Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/43/50/6bd8600b4843f0a9d939e0cc0f4160f4c727bd6c69e4f7e294a1caa93db8/multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:1fb8c1a3480c130c3a6422d5f16f3cad6552bf08c2089dd288ba7134649183b5", size = 516796, upload-time = "2026-10-24T20:40:13.481Z" },
+    { url = "https://files.pythonhosted.org/packages/7b/9f/ae4d6c442e11aea5ff631f36e4e8d5ff4d1f4c330d2c2721cb729fa5eed6/multidict-7.2.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:d615377a8e7bfc4f1983ede3f411c2ac2b0f7c3053f262d0437b7d8bcc4485e3", size = 508675, upload-time = "2026-10-24T20:40:17.249Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/96/1aaad0e5df33f1f5af21775c411349c0234a6edd581ea403bc81919a6eab/multidict-7.2.1-py3-none-any.whl", hash = "sha256:08ea94663d9e7c25d14d78222f7aee906c472d4837766bec62477c38f6e419dc", size = 28145, upload-time = "2026-10-24T20:40:59.159Z" },
+]
+
+[[package]]
+name = "multiprocess"
+version = "0.70.19"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "dill", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a2/f2/e783ac7f2aeeed14e9e12801f22529cc7e6b7ab80928d6dcce4e9f00922d/multiprocess-0.70.19.tar.gz", hash = "sha256:952021e0e6c55a4a9fe4cd787895b86e239a40e76802a789d6305398d3975897", size = 2079989, upload-time = "2026-01-19T06:47:39.744Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e3/45/8004d1e6b9185c1a444d6b55ac5682acf9d98035e54386d967366035a03a/multiprocess-0.70.19-py310-none-any.whl", hash = "sha256:97404393419dcb2a8385910864eedf47a3cadf82c66345b44f036420eb0b5d87", size = 134948, upload-time = "2026-01-19T06:47:32.325Z" },
+    { url = "https://files.pythonhosted.org/packages/86/c2/dec9722dc3474c164a0b6bcd9a7ed7da542c98af8cabce05374abab35edd/multiprocess-0.70.19-py311-none-any.whl", hash = "sha256:928851ae7973aea4ce0eaf330bbdafb2e01398a91518d5c8818802845564f45c", size = 144457, upload-time = "2026-01-19T06:47:33.711Z" },
+    { url = "https://files.pythonhosted.org/packages/71/70/38998b950a97ea279e6bd657575d22d1a2047256caf707d9a10fbce4f065/multiprocess-0.70.19-py312-none-any.whl", hash = "sha256:3a56c0e85dd5025161bac5ce138dcac1e49174c7d8e74596537e729fd5c53c28", size = 150281, upload-time = "2026-01-19T06:47:35.037Z" },
+    { url = "https://files.pythonhosted.org/packages/7e/82/69e539c4c2027f1e1697e09aaa2449243085a0edf81ae2c6341e84d769b6/multiprocess-0.70.19-py39-none-any.whl", hash = "sha256:0d4b4397ed669d371c81dcd1ef33fd384a44d6c3de1bd0ca7ac06d837720d3c5", size = 133477, upload-time = "2026-01-19T06:47:38.619Z" },
+]
+
+[[package]]
+name = "networkx"
+version = "3.7"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/dc/76/3af777226b63a5e64a6b36b1ec5855c14e2b94a37096d4760e595fc43511/networkx-3.7.tar.gz", hash = "sha256:fd77a511bd90f39f3d016351345b52cf5319b813bdca01de3f755d3cca62e96a", size = 1866482, upload-time = "2026-09-21T16:45:16.974Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl", hash = "sha256:e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0", size = 2142205, upload-time = "2026-09-21T16:45:14.609Z" },
+]
+
+[[package]]
+name = "ninja"
+version = "1.13.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/92/410b7917d16ab54c04b05cc32b9284803671d91cf79d33be6009c28d4ea8/ninja-1.13.2.tar.gz", hash = "sha256:525bfa3fc88aa30a4467df270fd5be6f9fcae8061d54d4df74ea1dc5abd5a975", size = 243739, upload-time = "2026-08-30T15:49:51.897Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6e/53/ebfed7b689c338dd8ebeec9c0730c8d56821292f14e2536e5f3ef1a05744/ninja-1.13.2-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:65a24341b5ac09fcadcc37082660be40a94174e51a937fabf6e2cae26225fa2c", size = 183365, upload-time = "2026-08-30T15:49:34.53Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/5f/c511f2952f94ab2966d60edd9c34e744ea32f2724b1184b62270bde55b3a/ninja-1.13.2-py3-none-musllinux_1_2_x86_64.whl", hash = "sha256:915bd482c4be41c75120fd67a22e0bb3f0fbb3bbc5f95b89787deadd59e27ef2", size = 544460, upload-time = "2026-08-30T15:49:46.29Z" },
+]
+
+[[package]]
+name = "numpy"
+version = "1.26.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/65/6e/09db70a523a96d25e115e71cc56a6f9031e7b8cd166c1ac8438307c14058/numpy-1.26.4.tar.gz", hash = "sha256:2a02aba9ed12e4ac4eb3ea9421c420301a0c6460d9830d74a9df87efa4912010", size = 15786129, upload-time = "2024-02-06T00:26:44.495Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0f/50/de23fde84e45f5c4fda2488c759b69990fd4512387a8632860f3ac9cd225/numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed", size = 17950613, upload-time = "2024-02-05T23:56:56.054Z" },
+    { url = "https://files.pythonhosted.org/packages/76/8c/2ba3902e1a0fc1c74962ea9bb33a534bb05984ad7ff9515bf8d07527cadd/numpy-1.26.4-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "sha256:1dda2e7b4ec9dd512f84935c5f126c8bd8b9f2fc001e9f54af255e8c5f16b0e0", size = 17786643, upload-time = "2024-02-05T23:57:56.585Z" },
+]
+
+[[package]]
+name = "nvidia-cublas-cu12"
+version = "12.8.4.1"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/dc/61/e24b560ab2e2eaeb3c839129175fb330dfcfc29e5203196e5541a4c44682/nvidia_cublas_cu12-12.8.4.1-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:8ac4e771d5a348c551b2a426eda6193c19aa630236b418086020df5ba9667142", size = 594346921, upload-time = "2025-03-07T01:44:31.254Z" },
+]
+
+[[package]]
+name = "nvidia-cuda-cupti-cu12"
+version = "12.8.90"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f8/02/2adcaa145158bf1a8295d83591d22e4103dbfd821bcaf6f3f53151ca4ffa/nvidia_cuda_cupti_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ea0cb07ebda26bb9b29ba82cda34849e73c166c18162d3913575b0c9db9a6182", size = 10248621, upload-time = "2025-03-07T01:40:21.213Z" },
+]
+
+[[package]]
+name = "nvidia-cuda-nvrtc-cu12"
+version = "12.8.93"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/05/6b/32f747947df2da6994e999492ab306a903659555dddc0fbdeb9d71f75e52/nvidia_cuda_nvrtc_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl", hash = "sha256:a7756528852ef889772a84c6cd89d41dfa74667e24cca16bb31f8f061e3e9994", size = 88040029, upload-time = "2025-03-07T01:42:13.562Z" },
+]
+
+[[package]]
+name = "nvidia-cuda-runtime-cu12"
+version = "12.8.90"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0d/9b/a997b638fcd068ad6e4d53b8551a7d30fe8b404d6f1804abf1df69838932/nvidia_cuda_runtime_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:adade8dcbd0edf427b7204d480d6066d33902cab2a4707dcfc48a2d0fd44ab90", size = 954765, upload-time = "2025-03-07T01:40:01.615Z" },
+]
+
+[[package]]
+name = "nvidia-cudnn-cu12"
+version = "9.10.2.21"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "nvidia-cublas-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ba/51/e123d997aa098c61d029f76663dedbfb9bc8dcf8c60cbd6adbe42f76d049/nvidia_cudnn_cu12-9.10.2.21-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:949452be657fa16687d0930933f032835951ef0892b37d2d53824d1a84dc97a8", size = 706758467, upload-time = "2025-06-06T21:54:08.597Z" },
+]
+
+[[package]]
+name = "nvidia-cufft-cu12"
+version = "11.3.3.83"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "nvidia-nvjitlink-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1f/13/ee4e00f30e676b66ae65b4f08cb5bcbb8392c03f54f2d5413ea99a5d1c80/nvidia_cufft_cu12-11.3.3.83-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:4d2dd21ec0b88cf61b62e6b43564355e5222e4a3fb394cac0db101f2dd0d4f74", size = 193118695, upload-time = "2025-03-07T01:45:27.821Z" },
+]
+
+[[package]]
+name = "nvidia-cufile-cu12"
+version = "1.13.1.3"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bb/fe/1bcba1dfbfb8d01be8d93f07bfc502c93fa23afa6fd5ab3fc7c1df71038a/nvidia_cufile_cu12-1.13.1.3-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1d069003be650e131b21c932ec3d8969c1715379251f8d23a1860554b1cb24fc", size = 1197834, upload-time = "2025-03-07T01:45:50.723Z" },
+]
+
+[[package]]
+name = "nvidia-curand-cu12"
+version = "10.3.9.90"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fb/aa/6584b56dc84ebe9cf93226a5cde4d99080c8e90ab40f0c27bda7a0f29aa1/nvidia_curand_cu12-10.3.9.90-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:b32331d4f4df5d6eefa0554c565b626c7216f87a06a4f56fab27c3b68a830ec9", size = 63619976, upload-time = "2025-03-07T01:46:23.323Z" },
+]
+
+[[package]]
+name = "nvidia-cusolver-cu12"
+version = "11.7.3.90"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "nvidia-cublas-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cusparse-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-nvjitlink-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/85/48/9a13d2975803e8cf2777d5ed57b87a0b6ca2cc795f9a4f59796a910bfb80/nvidia_cusolver_cu12-11.7.3.90-py3-none-manylinux_2_27_x86_64.whl", hash = "sha256:4376c11ad263152bd50ea295c05370360776f8c3427b30991df774f9fb26c450", size = 267506905, upload-time = "2025-03-07T01:47:16.273Z" },
+]
+
+[[package]]
+name = "nvidia-cusparse-cu12"
+version = "12.5.8.93"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "nvidia-nvjitlink-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c2/f5/e1854cb2f2bcd4280c44736c93550cc300ff4b8c95ebe370d0aa7d2b473d/nvidia_cusparse_cu12-12.5.8.93-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1ec05d76bbbd8b61b06a80e1eaf8cf4959c3d4ce8e711b65ebd0443bb0ebb13b", size = 288216466, upload-time = "2025-03-07T01:48:13.779Z" },
+]
+
+[[package]]
+name = "nvidia-cusparselt-cu12"
+version = "0.7.1"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/56/79/12978b96bd44274fe38b5dde5cfb660b1d114f70a65ef962bcbbed99b549/nvidia_cusparselt_cu12-0.7.1-py3-none-manylinux2014_x86_64.whl", hash = "sha256:f1bb701d6b930d5a7cea44c19ceb973311500847f81b634d802b7b539dc55623", size = 287193691, upload-time = "2025-02-26T00:15:44.104Z" },
+]
+
+[[package]]
+name = "nvidia-nccl-cu12"
+version = "2.27.5"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6e/89/f7a07dc961b60645dbbf42e80f2bc85ade7feb9a491b11a1e973aa00071f/nvidia_nccl_cu12-2.27.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ad730cf15cb5d25fe849c6e6ca9eb5b76db16a80f13f425ac68d8e2e55624457", size = 322348229, upload-time = "2025-06-26T04:11:28.385Z" },
+]
+
+[[package]]
+name = "nvidia-nvjitlink-cu12"
+version = "12.8.93"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f6/74/86a07f1d0f42998ca31312f998bd3b9a7eff7f52378f4f270c8679c77fb9/nvidia_nvjitlink_cu12-12.8.93-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl", hash = "sha256:81ff63371a7ebd6e6451970684f916be2eab07321b73c9d244dc2b4da7f73b88", size = 39254836, upload-time = "2025-03-07T01:49:55.661Z" },
+]
+
+[[package]]
+name = "nvidia-nvshmem-cu12"
+version = "3.4.5"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b5/09/6ea3ea725f82e1e76684f0708bbedd871fc96da89945adeba65c3835a64c/nvidia_nvshmem_cu12-3.4.5-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:042f2500f24c021db8a06c5eec2539027d57460e1c1a762055a6554f72c369bd", size = 139103095, upload-time = "2025-09-06T00:32:31.266Z" },
+]
+
+[[package]]
+name = "nvidia-nvtx-cu12"
+version = "12.8.90"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a2/eb/86626c1bbc2edb86323022371c39aa48df6fd8b0a1647bc274577f72e90b/nvidia_nvtx_cu12-12.8.90-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5b17e2001cc0d751a5bc2c6ec6d26ad95913324a4adb86788c944f8ce9ba441f", size = 89954, upload-time = "2025-03-07T01:42:44.131Z" },
+]
+
+[[package]]
+name = "openai"
+version = "3.61.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "httpx2", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "jiter", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pydantic", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "sniffio", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a2/f9/782171a4e15424c02df5de4bd1beb57363887065c3bc5b58b2086b8ae10f/openai-3.61.0.tar.gz", hash = "sha256:8a43220fd5c0325a2d1bd1dcfc5dd30898313cf6e889dfb57d5467fb000421d0", size = 2443165, upload-time = "2026-11-30T21:22:30.971Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a8/11/2a454666d336b0e35f58e552aa45edc03a6f9e18012465b9e39aa0314418/openai-3.61.0-py3-none-any.whl", hash = "sha256:4a89e02f1076c46b95c8e8c7ab86626b9c4f4ab4fa326943c49d1f764947ada1", size = 2457885, upload-time = "2026-11-30T21:22:27.848Z" },
+]
+
+[[package]]
+name = "packaging"
+version = "26.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a", size = 355877, upload-time = "2026-11-23T21:44:11.152Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2", size = 140049, upload-time = "2026-11-23T21:44:09.531Z" },
+]
+
+[[package]]
+name = "pandas"
+version = "3.0.6"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "python-dateutil", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e2/17/d7b106e05bfa642e8694451e7d3d759c6a241c5386a5d962e4f66c047e06/pandas-3.0.6.tar.gz", hash = "sha256:66b07ef7315a31bfe1089cd3d71a7de781c9dca986762d0b4fe7c0ef17465d10", size = 4667686, upload-time = "2026-09-17T23:23:18.345Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/cb/67/0c0f18e38d7f2d2af8c24b3315bc4046e73bbdd4a5540405506671ad0c0d/pandas-3.0.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0704044b676496b8350e023b09f174a26772456c974a2b11c36bebb558c9490d", size = 10788193, upload-time = "2026-09-17T23:20:58.617Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/d2/b1182e8d39100369d7f13f4a125a3fb6b096fef112c46d0566c25781ff68/pandas-3.0.6-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:569e114072b24fc4970c12e2b4bab252671668a40b324318903380cab0254c0c", size = 11838173, upload-time = "2026-09-17T23:21:04.85Z" },
+    { url = "https://files.pythonhosted.org/packages/c7/33/5b717af24d2f27995e51e0875a269dddd373045216e34cf62e3aa764eaa1/pandas-3.0.6-cp312-cp312-pyemscripten_2024_0_wasm32.whl", hash = "sha256:2a8fc94be2ee5f1d86f97aacd8cc566f81680b6498e76f3007421bb5d98151bf", size = 7118499, upload-time = "2026-09-17T23:21:07.661Z" },
+]
+
+[[package]]
+name = "propcache"
+version = "0.5.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/b3/9a/9fbf4e4ec0c2d7f1c32519fff782ef467859b8faa9fbc5331a96f6395d43/propcache-0.5.4.tar.gz", hash = "sha256:ff6b113f50bc066a698db5d944d2c6dc7507168dd3341e255a8892fd0715a558", size = 61545, upload-time = "2026-09-16T00:17:14.386Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/85/9f/83a07b6ec0e043c050cfdd35fb0cf1b7897b91d554d6eea293740309afe7/propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:2814ecd8e818f487bee4b0f921bc4d1c176cc5fc71ac0f072d0fa67eda4ac14b", size = 250424, upload-time = "2026-09-16T00:14:36.894Z" },
+    { url = "https://files.pythonhosted.org/packages/51/6f/eeca9647245d5f92e87d53e5f14335bb42fce1a7e6842c8045b364eded8b/propcache-0.5.4-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:8a235f73d6e020855dc29dff012d920c02ee0feab8d73a24185a7569f4be1161", size = 247134, upload-time = "2026-09-16T00:14:46.976Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/cd/785c64ed382f3f04201870267b02783f63b4678c2acfddc177a3ebcc2727/propcache-0.5.4-py3-none-any.whl", hash = "sha256:62c60aec739ed00124573cce1178138fd690c7676352d67a37328c1cf51d7468", size = 16338, upload-time = "2026-09-16T00:17:13.106Z" },
+]
+
+[[package]]
+name = "psutil"
+version = "7.2.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/aa/c6/d1ddf4abb55e93cebc4f2ed8b5d6dbad109ecb8d63748dd2b20ab5e57ebe/psutil-7.2.2.tar.gz", hash = "sha256:0746f5f8d406af344fd547f1c8daa5f5c33dbc293bb8d6a16d80b4bb88f59372", size = 493740, upload-time = "2026-01-28T18:14:54.428Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b5/70/5d8df3b09e25bce090399cf48e452d25c935ab72dad19406c77f4e828045/psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:076a2d2f923fd4821644f5ba89f059523da90dc9014e85f8e45a5774ca5bc6f9", size = 155560, upload-time = "2026-01-28T18:15:25.976Z" },
+    { url = "https://files.pythonhosted.org/packages/04/78/0acd37ca84ce3ddffaa92ef0f571e073faa6d8ff1f0559ab1272188ea2be/psutil-7.2.2-cp36-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:b58fabe35e80b264a4e3bb23e6b96f9e45a3df7fb7eed419ac0e5947c61e47cc", size = 148266, upload-time = "2026-01-28T18:15:31.597Z" },
+]
+
+[[package]]
+name = "pyarrow"
+version = "25.0.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/3d/e3/27f57f80141379d60defe6703eb50a707325706f07fedfd1312c7a751995/pyarrow-25.0.1.tar.gz", hash = "sha256:9150a83248bfed9813ea3c3af74c3856c1984d444aa28e58bf7733b9750ddf6a", size = 1201653, upload-time = "2026-08-10T12:40:53.904Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/60/c9/711ca85d79f1ec98f29a5eae2b051e25b4ecec5de3e3c0e2d5c5dcb15664/pyarrow-25.0.1-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:5389cdf79447ed1515c9e31620e6e1e2302249564d603f2ad727d4f6d313e4c3", size = 50102437, upload-time = "2026-08-10T12:38:22.487Z" },
+    { url = "https://files.pythonhosted.org/packages/e8/83/4e5ae02a9341571b18a6fca380ac7a58ce6ddae7ab3c060208c0a1e79f02/pyarrow-25.0.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:6109c94d8b9f3b17a041daca16cacb2f651ad8f1ef70a4232c2c0f37a23da2a8", size = 53144206, upload-time = "2026-08-10T12:38:34.862Z" },
+]
+
+[[package]]
+name = "pycparser"
+version = "3.12"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz", hash = "sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6", size = 158785, upload-time = "2026-10-22T13:40:03.56Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl", hash = "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e", size = 62600, upload-time = "2026-10-22T13:40:02.021Z" },
+]
+
+[[package]]
+name = "pydantic"
+version = "2.14.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "annotated-types", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pydantic-core", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-inspection", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/8e/25/3ec212432a6031b65f043eaca9c820ddf87c0d0aa330023e64f79fcb5db6/pydantic-2.14.4.tar.gz", hash = "sha256:7c19f1d46f8accf55a4617a6116e1ade64840870f397b846a2c53fb9019414ba", size = 927354, upload-time = "2026-11-19T12:57:39.767Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl", hash = "sha256:653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc", size = 494865, upload-time = "2026-11-19T12:57:37.688Z" },
+]
+
+[[package]]
+name = "pydantic-core"
+version = "2.50.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/fb/63/0ceb815a7762576027ce388544c573d440574f95afb1302a2496b96db548/pydantic_core-2.50.5.tar.gz", hash = "sha256:1e740886083ff95530d694e6a3f09ed914bcf92a496d16acd307c6c3484fc36d", size = 523285, upload-time = "2026-11-19T12:56:38.067Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/be/5b/897bf2e3cc5f65dc01507d90323c13cab659c0432cc3c70b353e5be40f2f/pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d", size = 2264846, upload-time = "2026-11-19T12:54:13.244Z" },
+    { url = "https://files.pythonhosted.org/packages/08/b6/697b1f2af3fc0ea26934dc269458d72ef2340797a9dbe60e79ca36a589f9/pydantic_core-2.50.5-cp312-cp312-musllinux_1_1_x86_64.whl", hash = "sha256:3cf575867ecaf89aca440e5a4253d2facf1ca37bab30a4e8c205ec611228126a", size = 2501161, upload-time = "2026-11-19T12:54:18.653Z" },
+    { url = "https://files.pythonhosted.org/packages/d4/d1/a720b66b4e13e0b5623370bd71b1e376a193d92e20e7dbef7748678c00df/pydantic_core-2.50.5-graalpy312-graalpy250_312_native-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:98b92dad690e6578cc0b504eda53d53adaa4f34bd09c97a547a957e419544eb7", size = 2283625, upload-time = "2026-11-19T12:56:16.458Z" },
+]
+
+[[package]]
+name = "python-dateutil"
+version = "4.0.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "tzdata", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/18/39/b3927f3616f6223832f9b760e4208e8a7c7e1dea2b4d9ad7d32a5d214c3a/python_dateutil-4.0.0.tar.gz", hash = "sha256:d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06", size = 250419, upload-time = "2026-11-01T07:02:42.426Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl", hash = "sha256:a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c", size = 92853, upload-time = "2026-11-01T07:02:40.797Z" },
+]
+
+[[package]]
+name = "pyyaml"
+version = "6.0.4"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz", hash = "sha256:e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a", size = 136336, upload-time = "2026-11-20T23:37:05.977Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/94/80/1d27f7084b983b7cfd1fb35e65a38276d9eddfdcdabc0922bb26cf9521bc/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:93bfb2459195406a518e2f487a9bbf01df240175f31e06f5a252ac6734c7bbf0", size = 849249, upload-time = "2026-11-20T23:35:05.457Z" },
+    { url = "https://files.pythonhosted.org/packages/05/bb/f7df529541b98113bea84129a78f93c3889acb08385ca25f9786823dce67/pyyaml-6.0.4-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:f5c410f9e2ffc9286279a46f2e8c107edaf3b1123510af59c828a9c15b23c9db", size = 825424, upload-time = "2026-11-20T23:35:07.783Z" },
+]
+
+[[package]]
+name = "referencing"
+version = "0.37.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "attrs", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "rpds-py", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/22/f5/df4e9027acead3ecc63e50fe1e36aca1523e1719559c499951bb4b53188f/referencing-0.37.0.tar.gz", hash = "sha256:44aefc3142c5b842538163acb373e24cce6632bd54bdb01b21ad5863489f50d8", size = 78036, upload-time = "2025-10-13T15:30:48.871Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2c/58/ca301544e1fa93ed4f80d724bf5b194f6e4b945841c5bfd555878eea9fcb/referencing-0.37.0-py3-none-any.whl", hash = "sha256:381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231", size = 26766, upload-time = "2025-10-13T15:30:47.625Z" },
+]
+
+[[package]]
+name = "regex"
+version = "2026.11.30"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/a2/60/19b5ec2ec57aeebbbe885ef4ee4722e135397b682380ecaf5e17fcbad068/regex-2026.11.30.tar.gz", hash = "sha256:6f40525f29f780b384f85511d83c4be4ae3832ed1a5eb786cc13cf3d62a7fef4", size = 424184, upload-time = "2026-11-30T11:44:57.247Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3e/59/71b075e5f066c6acf63b154174657e5d42070776b412f4086b8d1e8ffa29/regex-2026.11.30-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:cb443e16e74e00bd1700e2460a7224a25cbfb4b22a6f9119d6f4e257c3942ca9", size = 821020, upload-time = "2026-11-30T11:43:02.48Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/b3/8626e65c63ace31710d86bd557972936d6ea7aecad3ff850e70967e81cbf/regex-2026.11.30-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:4e5825a235f246d16bb93fb6acf900dd6dd6ae0d32e2d7b46c775d95a88341b7", size = 808119, upload-time = "2026-11-30T11:43:10.357Z" },
+]
+
+[[package]]
+name = "requests"
+version = "2.34.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "certifi", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "charset-normalizer", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "idna", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "urllib3", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz", hash = "sha256:f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed", size = 142856, upload-time = "2026-05-14T19:25:27.735Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl", hash = "sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0", size = 73075, upload-time = "2026-05-14T19:25:26.443Z" },
+]
+
+[[package]]
+name = "rfc3339-validator"
+version = "0.1.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "six", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/28/ea/a9387748e2d111c3c2b275ba970b735e04e15cdb1eb30693b6b5708c4dbd/rfc3339_validator-0.1.4.tar.gz", hash = "sha256:138a2abdf93304ad60530167e51d2dfb9549521a836871b88d7f4695d0022f6b", size = 5513, upload-time = "2021-05-12T16:37:54.178Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7b/44/4e421b96b67b2daff264473f7465db72fbdf36a07e05494f50300cc7b0c6/rfc3339_validator-0.1.4-py2.py3-none-any.whl", hash = "sha256:24f6ec1eda14ef823da9e36ec7113124b39c04d50a4d3d3a3c2859577e7791fa", size = 3490, upload-time = "2021-05-12T16:37:52.536Z" },
+]
+
+[[package]]
+name = "rfc3986-validator"
+version = "0.1.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/da/88/f270de456dd7d11dcc808abfa291ecdd3f45ff44e3b549ffa01b126464d0/rfc3986_validator-0.1.1.tar.gz", hash = "sha256:3d44bde7921b3b9ec3ae4e3adca370438eccebc676456449b145d533b240d055", size = 6760, upload-time = "2019-10-28T16:00:19.144Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/9e/51/17023c0f8f1869d8806b979a2bffa3f861f26a3f1a66b094288323fba52f/rfc3986_validator-0.1.1-py2.py3-none-any.whl", hash = "sha256:2f235c432ef459970b4306369336b9d5dbdda31b510ca1e327636e01f528bfa9", size = 4242, upload-time = "2019-10-28T16:00:13.976Z" },
+]
+
+[[package]]
+name = "rpds-py"
+version = "2026.9.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/68/3bd46b8a5e01d3c2ebdf9c5e9497912e3fe0cde02bac21a7130ca866e403/rpds_py-2026.9.1.tar.gz", hash = "sha256:4793ef7f78268b124b73fa933440f01d258bbae01de9fa53e9080c9ab0425a12", size = 63948, upload-time = "2026-10-04T16:32:36.469Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1d/6d/b26eb1e75395925b3a142ed351cbed2ec8212f5c9d937aee3df32c701baa/rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab", size = 371261, upload-time = "2026-10-04T16:29:25.1Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/bc/92a4ecf27301b886232a413360f6b348a81d55ffef654f2ebda5970ebc3d/rpds_py-2026.9.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:46d80bc76b51a6c24f9944368c28d38b8bcbcea1da4f2f8d3ebc31a67e8c6ec6", size = 578509, upload-time = "2026-10-04T16:29:33.01Z" },
+    { url = "https://files.pythonhosted.org/packages/32/c3/bb59ba16a6b4a57995d15b8c04c00f28df3b938c4dcdde48fbe0f73edb0c/rpds_py-2026.9.1-pp312-pypy312_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:d1028417bb44037eb3069c1009bd7b7277212876cda22fbe565b0bca9fab6d2c", size = 380748, upload-time = "2026-10-04T16:32:17.727Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/a5/9672e532fe02cd3b92c78cfd8743abca939d96853006c63835009a1ecb6f/rpds_py-2026.9.1-pp312-pypy312_pp73-musllinux_1_2_x86_64.whl", hash = "sha256:6b9bf3135b4ad5981df9a73d71a35272d650a2985ae9c2746357b24d59de2448", size = 591126, upload-time = "2026-10-04T16:32:29.274Z" },
+]
+
+[[package]]
+name = "safetensors"
+version = "0.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/06/f955dbbb1859e3bd23c8ac6141af5106e7ad5fedec4a3a6e3d60f94b7001/safetensors-0.8.0.tar.gz", hash = "sha256:fabaf3e0f18a6618d9b36560682562157f77c2b71fcffc7b432be2baed9d753d", size = 325846, upload-time = "2026-06-09T07:52:25.563Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/28/50/f203ff3a3ddfe19308efc83c5a3a29ed02bf786732ec35e68bf9162f3365/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774", size = 516040, upload-time = "2026-06-09T07:52:16.29Z" },
+    { url = "https://files.pythonhosted.org/packages/27/43/41c1621732edd934d868a00d1b891584c892a7b62a9aab82ea5a0a5623ee/safetensors-0.8.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:8e080062fcde23be189565e1c3305d16751a218ecf9412c8601e64204eb6f846", size = 722361, upload-time = "2026-06-09T07:52:23.924Z" },
+]
+
+[[package]]
+name = "setuptools"
+version = "84.2.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz", hash = "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc", size = 1230289, upload-time = "2026-10-20T19:01:37.742Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl", hash = "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2", size = 876263, upload-time = "2026-10-20T19:01:35.678Z" },
+]
+
+[[package]]
+name = "six"
+version = "1.17.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz", hash = "sha256:ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81", size = 34031, upload-time = "2024-12-04T17:35:28.174Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl", hash = "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274", size = 11050, upload-time = "2024-12-04T17:35:26.475Z" },
+]
+
+[[package]]
+name = "sniffio"
+version = "1.3.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/a2/87/a6771e1546d97e7e041b6ae58d80074f81b7d5121207425c964ddf5cfdbd/sniffio-1.3.1.tar.gz", hash = "sha256:f4324edc670a0f49750a81b895f35c3adb843cca46f0530f79fc1babb23789dc", size = 20372, upload-time = "2024-02-25T23:20:04.057Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl", hash = "sha256:2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2", size = 10235, upload-time = "2024-02-25T23:20:01.196Z" },
+]
+
+[[package]]
+name = "soundfile"
+version = "0.13.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "cffi", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "numpy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e1/41/9b873a8c055582859b239be17902a85339bec6a30ad162f98c9b0288a2cc/soundfile-0.13.1.tar.gz", hash = "sha256:b2c68dab1e30297317080a5b43df57e302584c49e2942defdde0acccc53f0e5b", size = 46156, upload-time = "2025-01-25T09:17:04.831Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/64/28/e2a36573ccbcf3d57c00626a21fe51989380636e821b341d36ccca0c1c3a/soundfile-0.13.1-py2.py3-none-any.whl", hash = "sha256:a23c717560da2cf4c7b5ae1142514e0fd82d6bbd9dfc93a50423447142f2c445", size = 25751, upload-time = "2025-01-25T09:16:44.235Z" },
+    { url = "https://files.pythonhosted.org/packages/57/5e/70bdd9579b35003a489fc850b5047beeda26328053ebadc1fb60f320f7db/soundfile-0.13.1-py2.py3-none-manylinux_2_28_x86_64.whl", hash = "sha256:03267c4e493315294834a0870f31dbb3b28a95561b80b134f0bd3cf2d5f0e618", size = 1313646, upload-time = "2025-01-25T09:16:54.872Z" },
+]
+
+[[package]]
+name = "sympy"
+version = "1.14.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "mpmath", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/83/d3/803453b36afefb7c2bb238361cd4ae6125a569b4db67cd9e79846ba2d68c/sympy-1.14.0.tar.gz", hash = "sha256:d3d3fe8df1e5a0b42f0e7bdf50541697dbe7d23746e894990c030e2b05e72517", size = 7793921, upload-time = "2025-04-27T18:05:01.611Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl", hash = "sha256:e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5", size = 6299353, upload-time = "2025-04-27T18:04:59.103Z" },
+]
+
+[[package]]
+name = "tokenizers"
+version = "0.21.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "huggingface-hub", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c2/2f/402986d0823f8d7ca139d969af2917fefaa9b947d1fb32f6168c509f2492/tokenizers-0.21.4.tar.gz", hash = "sha256:fa23f85fbc9a02ec5c6978da172cdcbac23498c3ca9f3645c5c68740ac007880", size = 351253, upload-time = "2025-07-28T15:48:54.325Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f2/90/273b6c7ec78af547694eddeea9e05de771278bd20476525ab930cecaf7d8/tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:51b7eabb104f46c1c50b486520555715457ae833d5aee9ff6ae853d1130506ff", size = 3115426, upload-time = "2025-07-28T15:48:41.439Z" },
+    { url = "https://files.pythonhosted.org/packages/b7/0a/42348c995c67e2e6e5c89ffb9cfd68507cbaeb84ff39c49ee6e0a6dd0fd2/tokenizers-0.21.4-cp39-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:c212aa4e45ec0bb5274b16b6f31dd3f1c41944025c2358faaa5782c754e84c24", size = 9461980, upload-time = "2025-07-28T15:48:52.325Z" },
+]
+
+[[package]]
+name = "torch"
+version = "2.10.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "platform_machine == 'x86_64' and sys_platform == 'linux'",
+]
+dependencies = [
+    { name = "cuda-bindings", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "filelock", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "fsspec", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "jinja2", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "networkx", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cublas-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cuda-cupti-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cuda-nvrtc-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cuda-runtime-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cudnn-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cufft-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cufile-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-curand-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cusolver-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cusparse-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-cusparselt-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-nccl-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-nvjitlink-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-nvshmem-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "nvidia-nvtx-cu12", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "setuptools", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "sympy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "triton", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b3/7a/abada41517ce0011775f0f4eacc79659bc9bc6c361e6bfe6f7052a6b9363/torch-2.10.0-3-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:98c01b8bb5e3240426dcde1446eed6f40c778091c8544767ef1168fc663a05a6", size = 915622781, upload-time = "2026-03-11T14:17:11.354Z" },
+    { url = "https://files.pythonhosted.org/packages/23/8e/3c74db5e53bff7ed9e34c8123e6a8bfef718b2450c35eefab85bb4a7e270/torch-2.10.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:787124e7db3b379d4f1ed54dd12ae7c741c16a4d29b49c0226a89bea50923ffb", size = 915711952, upload-time = "2026-01-21T16:23:53.503Z" },
+]
+
+[[package]]
+name = "torch"
+version = "2.10.0+rocm7.1"
+source = { registry = "https://download.pytorch.org/whl/rocm7.1" }
+resolution-markers = [
+    "platform_machine == 'x86_64' and sys_platform == 'linux'",
+]
+dependencies = [
+    { name = "filelock", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "fsspec", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "jinja2", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "networkx", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "setuptools", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "sympy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "triton-rocm", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://download-r2.pytorch.org/whl/rocm7.1/torch-2.10.0%2Brocm7.1-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:008ee0d77bb8b5f9f4ee1f00212019c4619171e3c4195de56f253331b3bc320d", upload-time = "2026-01-26T16:51:17Z" },
+]
+
+[[package]]
+name = "torchaudio"
+version = "2.10.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "platform_machine == 'x86_64' and sys_platform == 'linux'",
+]
+dependencies = [
+    { name = "torch", version = "2.10.0", source = { registry = "https://pypi.org/simple" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda') or (platform_machine == 'x86_64' and sys_platform == 'linux' and extra != 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/98/25/e55a30d7138f8fe56ed006df25b0a3c27681f0ec7bc9989e1778e6d559c3/torchaudio-2.10.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:0e77b2956448d63790a99beed0b74ac8b8cd3a94dcdd9ad01974411078f46278", size = 1895234, upload-time = "2026-01-21T16:28:37.034Z" },
+]
+
+[[package]]
+name = "torchaudio"
+version = "2.10.0+rocm7.1"
+source = { registry = "https://download.pytorch.org/whl/rocm7.1" }
+resolution-markers = [
+    "platform_machine == 'x86_64' and sys_platform == 'linux'",
+]
+dependencies = [
+    { name = "torch", version = "2.10.0+rocm7.1", source = { registry = "https://download.pytorch.org/whl/rocm7.1" }, marker = "(platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+wheels = [
+    { url = "https://download-r2.pytorch.org/whl/rocm7.1/torchaudio-2.10.0%2Brocm7.1-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:a54b8c1f61de01b1ab946589aa015821dd11093544702249d20aba56913c68bb", upload-time = "2026-01-21T15:06:02Z" },
+]
+
+[[package]]
+name = "torchcodec"
+version = "0.10.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/29/34/ccc711b6dc581e43b8d8d227e4173a8826994ee7b68d6b3d82291f307325/torchcodec-0.10.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:6e43184d83ccced965b31cad5bb6200c779646fee2ec153a6d784b4def40c91b", size = 2083121, upload-time = "2026-01-22T15:41:37.947Z" },
+]
+
+[[package]]
+name = "tqdm"
+version = "4.70.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/0d/ea/b2a5bd54b28a324dae8211928b2d730b6547500342c7e6c6dea08bd0a485/tqdm-4.70.1.tar.gz", hash = "sha256:cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4", size = 171846, upload-time = "2026-09-11T07:25:16.601Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a7/03/921a3d3c75785aca9ebfbfcabfbc3a1be12e2ab5265deb026d55a5a3f83e/tqdm-4.70.1-py3-none-any.whl", hash = "sha256:c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73", size = 80199, upload-time = "2026-09-11T07:25:14.599Z" },
+]
+
+[[package]]
+name = "transformers"
+version = "4.49.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "filelock", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "huggingface-hub", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "numpy", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "packaging", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "pyyaml", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "regex", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "requests", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "safetensors", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "tokenizers", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "tqdm", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/79/50/46573150944f46df8ec968eda854023165a84470b42f69f67c7d475dabc5/transformers-4.49.0.tar.gz", hash = "sha256:7e40e640b5b8dc3f48743f5f5adbdce3660c82baafbd3afdfc04143cdbd2089e", size = 8610952, upload-time = "2025-02-17T15:19:03.614Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/20/37/1f29af63e9c30156a3ed6ebc2754077016577c094f31de7b2631e5d379eb/transformers-4.49.0-py3-none-any.whl", hash = "sha256:6b4fded1c5fee04d384b1014495b4235a2b53c87503d7d592423c06128cbbe03", size = 9970275, upload-time = "2025-02-17T15:18:58.814Z" },
+]
+
+[[package]]
+name = "triton"
+version = "3.6.0"
+source = { registry = "https://pypi.org/simple" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ab/a8/cdf8b3e4c98132f965f88c2313a4b493266832ad47fb52f23d14d4f86bb5/triton-3.6.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:74caf5e34b66d9f3a429af689c1c7128daba1d8208df60e81106b115c00d6fca", size = 188266850, upload-time = "2026-01-20T16:00:43.041Z" },
+]
+
+[[package]]
+name = "triton-rocm"
+version = "3.6.0"
+source = { registry = "https://download.pytorch.org/whl/rocm7.1" }
+wheels = [
+    { url = "https://download-r2.pytorch.org/whl/triton_rocm-3.6.0-cp312-cp312-linux_x86_64.whl", upload-time = "2026-01-20T18:39:32Z" },
+]
+
+[[package]]
+name = "truststore"
+version = "0.10.5"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/9f/c5201d42a484c061e528825fc8e2d565f5abd50a4ced6fb7d29c4ec99b2b/truststore-0.10.5.tar.gz", hash = "sha256:30d36967ccaded5cbb38d602c433f53600036c79d502f4533a49b60a03bbefcd", size = 28091, upload-time = "2026-10-12T22:27:31.808Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl", hash = "sha256:9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c", size = 19017, upload-time = "2026-10-12T22:27:30.377Z" },
+]
+
+[[package]]
+name = "typing-extensions"
+version = "4.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz", hash = "sha256:dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5", size = 113555, upload-time = "2026-07-02T08:40:05.92Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl", hash = "sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8", size = 45571, upload-time = "2026-07-02T08:40:04.659Z" },
+]
+
+[[package]]
+name = "typing-inspection"
+version = "0.4.5"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "typing-extensions", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ff/50/0195198eb1d75bab716bb0a813abea4cc394bfa17a92a189f021a34859af/typing_inspection-0.4.5.tar.gz", hash = "sha256:7f16c411e7930dc79596d42ab44672a3fe5f60eb34b781a1647e7872363120c7", size = 81194, upload-time = "2026-11-04T14:13:23.774Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl", hash = "sha256:bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39", size = 14874, upload-time = "2026-11-04T14:13:22.616Z" },
+]
+
+[[package]]
+name = "tzdata"
+version = "2026.6"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/7a/29/6a1391d31cd00ff9e927215a224a880e1e84e826b64ba80a499e51c074d8/tzdata-2026.6.tar.gz", hash = "sha256:85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d", size = 201017, upload-time = "2026-10-28T09:57:09.137Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl", hash = "sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec", size = 348210, upload-time = "2026-10-28T09:57:07.276Z" },
+]
+
+[[package]]
+name = "urllib3"
+version = "2.8.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz", hash = "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63", size = 458972, upload-time = "2026-09-15T19:29:36.253Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl", hash = "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3", size = 135717, upload-time = "2026-09-15T19:29:34.577Z" },
+]
+
+[[package]]
+name = "wheel"
+version = "0.48.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "packaging", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d0/20/50ed6bdf27dec98b568a8ae25dc599f35baa3d9709f9e83fd1edb56b9a90/wheel-0.48.0.tar.gz", hash = "sha256:94800765601e9171bf5d58d066e640662842bcedcbab982b2c90787a2c987322", size = 66471, upload-time = "2026-08-11T22:02:27.327Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2e/29/69cfbb602cd91690c55d38ba9fe53e6a7e76a6fa647bf38f19c138d25449/wheel-0.48.0-py3-none-any.whl", hash = "sha256:3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab", size = 33320, upload-time = "2026-08-11T22:02:26.1Z" },
+]
+
+[[package]]
+name = "xxhash"
+version = "4.1.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/c9/b5/3d11d3830ace56d67ea83136c24385c3b07da5a9bc62b73b0b94ac096da3/xxhash-4.1.0.tar.gz", hash = "sha256:c9b288e4c1f5dae54417bc8a05e6f6daf505783d916b4783f4dd2f2e7d5db486", size = 114122, upload-time = "2026-11-09T13:47:33.276Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c8/6e/fafa2dad5450701c525c27c05f2d93228af263679959bf4ed552840f1d04/xxhash-4.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:34b86625dc36b54403b525e1d7b74a64343d9b65cee6e94872c6bd70722267ac", size = 472238, upload-time = "2026-11-09T13:46:55.414Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/b9/a247c41dc8da68ed622c15e1cb215d0dba0c5028086a3ff56ddda7968f59/xxhash-4.1.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:603ff2f537328c225b1fb2e585c86bbc14eeecf9807434597a2c2beb7754d5d3", size = 454326, upload-time = "2026-11-09T13:46:52.158Z" },
+    { url = "https://files.pythonhosted.org/packages/25/81/628edafaf44feda1433563119da19bca5fab90590f82118b1affb85cdd76/xxhash-4.1.0-cp312-cp312-pyemscripten_2024_0_wasm32.whl", hash = "sha256:5a46ad49e39949f7036b59b63a76ecf699cbc883f68c709c215a409845e293c5", size = 21029, upload-time = "2026-11-09T13:46:54.183Z" },
+    { url = "https://files.pythonhosted.org/packages/88/33/f055ab55cfbdc35dbe75639ce24930513710376550a927bbd356ed01a7e9/xxhash-4.1.0-graalpy312-graalpy250_312_native-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:71e444112ff3207c51b5b499c1d61a75ebc4c08c6a763e0e250fe9565e05b62d", size = 45317, upload-time = "2026-11-09T13:49:05.86Z" },
+    { url = "https://files.pythonhosted.org/packages/1e/aa/0dbefd42116b6bd2fc96cbcf7836ff6d4241b1fead407ced196a5cb9b7a8/xxhash-4.1.0-pp312-pypy312_pp80-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:149940775d6a279baed5d90f1166a6c549443a3d4e922b3d6ded8bc6f491aae1", size = 47870, upload-time = "2026-11-09T13:47:28.986Z" },
+]
+
+[[package]]
+name = "yarl"
+version = "1.25.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "idna", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "multidict", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+    { name = "propcache", marker = "(platform_machine == 'x86_64' and sys_platform == 'linux') or (platform_machine != 'x86_64' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm') or (sys_platform != 'linux' and extra == 'extra-26-audiofc-mimo-audio-example-cuda' and extra == 'extra-26-audiofc-mimo-audio-example-rocm')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/75/16/e8be8e2fb175bbf41a0680381a319f1199fae256588241a2ac8677eafb49/yarl-1.25.1.tar.gz", hash = "sha256:03dd38de09bc213e9a8b29761eec33ee1d5318dac0e49d8af36e4d27830e23a7", size = 246245, upload-time = "2026-09-15T19:35:02.264Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bc/7b/ca212cbe170ac8b96e45317ecbcf9c3c3ecf0cdec98d5b088a9c4088929b/yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:c6f117789d22dce188e5754e8bc65b7e6ebf8cb73963b9fa761f672a5883769d", size = 117050, upload-time = "2026-09-15T19:31:17.241Z" },
+    { url = "https://files.pythonhosted.org/packages/05/79/ad94f93ca731bc9e44d321833ab96b82a4f9f5f63cf773f81a4aeea5ecc1/yarl-1.25.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:68782fdb4027b8d1eee25ec35e9a6db05e863b899eb0310b3a33b6c3fef55707", size = 117060, upload-time = "2026-09-15T19:31:31.367Z" },
+    { url = "https://files.pythonhosted.org/packages/54/22/318c7980066769c6bcd9221ed2248294f5698811da099013098c670565ed/yarl-1.25.1-py3-none-any.whl", hash = "sha256:681c758b0490f9e96b78e5fa8e8dc6e648e9185bb6eaebe73183c33ea0c445f3", size = 63617, upload-time = "2026-09-15T19:34:59.616Z" },
+]

@@ -1,0 +1,51 @@
+[project]
+name = "audiofc-kimi-audio-example"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "audio-fc",
+    "flash-attn==2.8.3",
+    "kimi-audio",
+    "ninja",
+    "packaging",
+    "psutil",
+    "setuptools",
+    "torch==2.10.0",
+    "torchaudio==2.10.0",
+    "torchvision==0.25.0",
+    "transformers==4.44.1",
+    "wheel",
+]
+
+[project.optional-dependencies]
+cuda = ["torch==2.10.0"]
+rocm = [
+    "torch==2.10.0+rocm7.1",
+    "torchaudio==2.10.0+rocm7.1",
+    "torchvision==0.25.0+rocm7.1",
+    "triton-rocm==3.6.0",
+]
+
+[tool.uv]
+conflicts = [[{ extra = "cuda" }, { extra = "rocm" }]]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+# Build against the selected Torch and Triton wheels in this environment.
+no-build-isolation-package = ["flash-attn", "kimi-audio"]
+
+[tool.uv.sources]
+audio-fc = { path = "../..", editable = true }
+kimi-audio = { git = "https://github.com/MoonshotAI/Kimi-Audio.git", rev = "349251e1d8f4f98d58fda59246381faecd7392e0" }
+torch = { index = "pytorch-rocm", extra = "rocm" }
+torchaudio = { index = "pytorch-rocm", extra = "rocm" }
+torchvision = { index = "pytorch-rocm", extra = "rocm" }
+triton-rocm = { index = "pytorch-rocm" }
+
+[[tool.uv.index]]
+name = "pytorch-rocm"
+url = "https://download.pytorch.org/whl/rocm7.1"
+explicit = true
+
+[[tool.uv.dependency-metadata]]
+name = "flash-attn"
+version = "2.8.3"
+requires-dist = ["torch", "einops"]

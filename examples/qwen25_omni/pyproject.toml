@@ -1,0 +1,11 @@
+[project]
+name = "audiofc-qwen25-omni-example"
+version = "0.1.0"
+requires-python = ">=3.14,<3.15"
+dependencies = ["audio-fc"]
+
+[project.optional-dependencies]
+cuda = ["vllm[audio]==0.20.0", "transformers==4.57.6"]
+
+[tool.uv.sources]
+audio-fc = { path = "../..", editable = true }

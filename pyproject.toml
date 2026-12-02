@@ -1,0 +1,33 @@
+[project]
+name = "audio-fc"
+version = "1.0.0"
+description = "Liquid Audio Function Call benchmark and evaluator"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.2.0",
+    "jsonschema>=4.26.0",
+    "openai>=3.52.0",
+    "pydantic>=2.14.3",
+    "rfc3339-validator>=0.1.4",
+    "rfc3986-validator>=0.1.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.4,<0.11.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 127
+
+[tool.ruff.lint]
+extend-select = ["I"]
+
+[tool.pyrefly]
+project-includes = ["src"]
+
+[dependency-groups]
+dev = [
+    "pyrefly>=1.4.1",
+    "ruff>=0.17.5",
+]

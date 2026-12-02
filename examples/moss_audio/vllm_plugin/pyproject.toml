@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools==79.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiofc-moss-audio-vllm"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[project.entry-points."vllm.general_plugins"]
+audiofc_moss_audio = "moss_audio_vllm_config:register"
+
+[tool.setuptools]
+py-modules = ["moss_audio_vllm_config"]
+
+[tool.uv]
+cache-keys = [{ file = "pyproject.toml" }, { file = "moss_audio_vllm_config.py" }]
